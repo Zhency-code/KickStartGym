@@ -1,0 +1,211 @@
+/* =========================================
+    KICKSTARTGYM - REUSABLE COMPONENTS
+    ========================================= */
+
+/* FORM TEXT */
+
+.form-eyebrow {
+    -fx-text-fill: #e3212b;
+    -fx-font-size: 11px;
+    -fx-font-weight: bold;
+}
+
+.form-title {
+    -fx-text-fill: white;
+    -fx-font-size: 39px;
+    -fx-font-weight: 900;
+}
+
+.form-description {
+    -fx-text-fill: #929292;
+    -fx-font-size: 13px;
+}
+
+.field-label {
+    -fx-text-fill: #e6e6e6;
+    -fx-font-size: 12px;
+    -fx-font-weight: bold;
+}
+
+.section-label {
+    -fx-text-fill: #e3212b;
+    -fx-font-size: 10px;
+    -fx-font-weight: bold;
+}
+
+/* INPUT FIELDS */
+
+.input-field {
+    -fx-background-color: #1c1c1c;
+    -fx-text-fill: white;
+    -fx-prompt-text-fill: #707070;
+    -fx-font-size: 13px;
+    -fx-background-radius: 9px;
+    -fx-border-color: #303030;
+    -fx-border-radius: 9px;
+    -fx-border-width: 1px;
+    -fx-padding: 15px;
+    -fx-pref-height: 49px;
+}
+
+.input-field:focused {
+    -fx-border-color: #e3212b;
+    -fx-background-color: #202020;
+}
+
+/* PRIMARY BUTTON */
+
+.primary-button {
+    -fx-background-color: #e3212b;
+    -fx-text-fill: white;
+    -fx-font-size: 12px;
+    -fx-font-weight: bold;
+    -fx-background-radius: 9px;
+    -fx-pref-height: 50px;
+    -fx-cursor: hand;
+}
+
+.primary-button:hover {
+    -fx-background-color: #c91923;
+}
+
+.primary-button:pressed {
+    -fx-background-color: #a9141c;
+}
+
+/* SECONDARY BUTTON */
+
+.secondary-button {
+    -fx-background-color: transparent;
+    -fx-border-color: #454545;
+    -fx-border-width: 1px;
+    -fx-border-radius: 6px;
+    -fx-background-radius: 6px;
+    -fx-text-fill: #f5f5f5;
+    -fx-font-size: 11px;
+    -fx-font-weight: bold;
+    -fx-padding: 13px;
+    -fx-cursor: hand;
+}
+
+.secondary-button:hover {
+    -fx-border-color: #e31b23;
+    -fx-text-fill: #e31b23;
+}
+
+/* LINKS */
+
+.forgot-link {
+    -fx-text-fill: #e3212b;
+    -fx-font-size: 11px;
+    -fx-border-color: transparent;
+    -fx-padding: 0;
+}
+
+.forgot-link:hover {
+    -fx-text-fill: #ff5960;
+}
+
+.signup-text {
+    -fx-text-fill: #929292;
+    -fx-font-size: 12px;
+}
+
+.signup-link {
+    -fx-text-fill: #e3212b;
+    -fx-font-size: 12px;
+    -fx-font-weight: bold;
+    -fx-border-color: transparent;
+    -fx-padding: 0;
+}
+
+.signup-link:hover {
+    -fx-text-fill: #ff5960;
+}
+
+/* STATUS */
+
+.status-label {
+    -fx-text-fill: #ff6868;
+    -fx-font-size: 11px;
+}
+
+.copyright-label {
+    -fx-text-fill: #656565;
+    -fx-font-size: 9px;
+}
+
+/* CHECKBOX */
+
+.terms-checkbox {
+    -fx-text-fill: #bcbcbc;
+    -fx-font-size: 11px;
+    -fx-cursor: hand;
+}
+
+.terms-checkbox .box {
+    -fx-background-color: #1c1c1c;
+    -fx-border-color: #454545;
+    -fx-border-radius: 4px;
+    -fx-background-radius: 4px;
+    -fx-cursor: hand;
+}
+
+.terms-checkbox:selected .box {
+    -fx-background-color: #e3212b;
+    -fx-border-color: #e3212b;
+}
+
+.terms-checkbox:selected .mark {
+    -fx-background-color: white;
+}
+
+/* LIGHT THEME */
+
+.login-root.light-theme .form-title {
+    -fx-text-fill: #151515;
+}
+
+.login-root.light-theme .form-description,
+.login-root.light-theme .signup-text {
+    -fx-text-fill: #666666;
+}
+
+.login-root.light-theme .field-label {
+    -fx-text-fill: #292929;
+}
+
+.login-root.light-theme .input-field {
+    -fx-background-color: white;
+    -fx-text-fill: #171717;
+    -fx-prompt-text-fill: #929292;
+    -fx-border-color: #dddddd;
+}
+
+.login-root.light-theme .input-field:focused {
+    -fx-border-color: #e3212b;
+    -fx-background-color: white;
+}
+
+.login-root.light-theme .copyright-label {
+    -fx-text-fill: #888888;
+}
+
+.login-root.light-theme .terms-checkbox {
+    -fx-text-fill: #555555;
+}
+
+.login-root.light-theme .terms-checkbox .box {
+    -fx-background-color: white;
+    -fx-border-color: #cccccc;
+}
+
+.login-root.light-theme .secondary-button {
+    -fx-text-fill: #222222;
+    -fx-border-color: #cccccc;
+}
+
+.login-root.light-theme .secondary-button:hover {
+    -fx-text-fill: #e31b23;
+    -fx-border-color: #e31b23;
+}

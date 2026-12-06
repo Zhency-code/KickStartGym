@@ -1,0 +1,247 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import java.net.URL?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.DatePicker?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ScrollPane?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.ColumnConstraints?>
+<?import javafx.scene.layout.GridPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.StackPane?>
+<?import javafx.scene.layout.VBox?>
+
+<BorderPane fx:id="root"
+            xmlns="http://javafx.com/javafx/27"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="kickstartgym.controllers.EditProfileController"
+            styleClass="edit-profile-root">
+
+    <stylesheets>
+        <URL value="@../../css/base.css"/>
+        <URL value="@../../css/components.css"/>
+        <URL value="@../../css/dashboard.css"/>
+        <URL value="@../../css/edit-profile.css"/>
+    </stylesheets>
+
+    <top>
+        <VBox spacing="8" styleClass="edit-profile-header">
+            <padding>
+                <Insets top="22" right="35" bottom="18" left="35"/>
+            </padding>
+
+            <Button text="%editProfile.back"
+                    onAction="#handleCancel"
+                    styleClass="back-button"/>
+
+            <Label text="%editProfile.title"
+                   styleClass="page-title"/>
+
+            <Label text="%editProfile.subtitle"
+                   styleClass="page-subtitle"/>
+        </VBox>
+    </top>
+
+    <center>
+        <ScrollPane fitToWidth="true"
+                    hbarPolicy="NEVER"
+                    styleClass="edit-profile-scroll">
+
+            <content>
+                <VBox spacing="22" styleClass="edit-profile-content">
+                    <padding>
+                        <Insets top="25" right="35" bottom="35" left="35"/>
+                    </padding>
+
+                    <!-- PROFILE PICTURE -->
+                    <VBox spacing="16" styleClass="profile-section">
+                        <Label text="%editProfile.picture.title"
+                               styleClass="section-title"/>
+
+                        <HBox spacing="24" alignment="CENTER_LEFT">
+
+                            <StackPane fx:id="avatarContainer"
+                                       styleClass="profile-avatar">
+
+                                <ImageView fx:id="profileImage"
+                                           fitWidth="120"
+                                           fitHeight="120"
+                                           preserveRatio="false"
+                                           smooth="true"
+                                           visible="false"/>
+
+                                <Label fx:id="avatarFallback"
+                                       text="?"
+                                       styleClass="avatar-fallback"/>
+                            </StackPane>
+
+                            <VBox spacing="10">
+                                <Label text="%editProfile.picture.heading"
+                                       styleClass="field-heading"/>
+
+                                <Label text="%editProfile.picture.description"
+                                       styleClass="field-description"/>
+
+                                <HBox spacing="10">
+                                    <Button text="%editProfile.picture.choose"
+                                            onAction="#handleChoosePhoto"
+                                            styleClass="primary-button"/>
+
+                                    <Button text="%editProfile.picture.remove"
+                                            onAction="#handleRemovePhoto"
+                                            styleClass="secondary-button"/>
+                                </HBox>
+                            </VBox>
+                        </HBox>
+                    </VBox>
+
+                    <!-- PERSONAL INFORMATION -->
+                    <VBox spacing="18" styleClass="profile-section">
+                        <Label text="%editProfile.personal.title"
+                               styleClass="section-title"/>
+
+                        <GridPane hgap="18" vgap="15">
+
+                            <columnConstraints>
+                                <ColumnConstraints percentWidth="50"/>
+                                <ColumnConstraints percentWidth="50"/>
+                            </columnConstraints>
+
+                            <Label text="%editProfile.firstName.label"
+                                   styleClass="field-heading"
+                                   GridPane.rowIndex="0"
+                                   GridPane.columnIndex="0"/>
+
+                            <TextField fx:id="firstNameField"
+                                       promptText="%editProfile.firstName.prompt"
+                                       styleClass="form-field"
+                                       GridPane.rowIndex="1"
+                                       GridPane.columnIndex="0"/>
+
+                            <Label text="%editProfile.middleName.label"
+                                   styleClass="field-heading"
+                                   GridPane.rowIndex="0"
+                                   GridPane.columnIndex="1"/>
+
+                            <TextField fx:id="middleNameField"
+                                       promptText="%editProfile.middleName.prompt"
+                                       styleClass="form-field"
+                                       GridPane.rowIndex="1"
+                                       GridPane.columnIndex="1"/>
+
+                            <Label text="%editProfile.lastName.label"
+                                   styleClass="field-heading"
+                                   GridPane.rowIndex="2"
+                                   GridPane.columnIndex="0"/>
+
+                            <TextField fx:id="lastNameField"
+                                       promptText="%editProfile.lastName.prompt"
+                                       styleClass="form-field"
+                                       GridPane.rowIndex="3"
+                                       GridPane.columnIndex="0"/>
+
+                            <Label text="%editProfile.birthday.label"
+                                   styleClass="field-heading"
+                                   GridPane.rowIndex="2"
+                                   GridPane.columnIndex="1"/>
+
+                            <DatePicker fx:id="birthdayPicker"
+                                        promptText="%editProfile.birthday.prompt"
+                                        maxWidth="Infinity"
+                                        styleClass="form-field"
+                                        GridPane.rowIndex="3"
+                                        GridPane.columnIndex="1"/>
+
+                            <Label text="%editProfile.gender.label"
+                                   styleClass="field-heading"
+                                   GridPane.rowIndex="4"
+                                   GridPane.columnIndex="0"/>
+
+                            <ComboBox fx:id="genderComboBox"
+                                      promptText="%editProfile.gender.prompt"
+                                      maxWidth="Infinity"
+                                      styleClass="form-field"
+                                      GridPane.rowIndex="5"
+                                      GridPane.columnIndex="0"/>
+
+                        </GridPane>
+                    </VBox>
+
+                    <!-- CONTACT INFORMATION -->
+                    <VBox spacing="18" styleClass="profile-section">
+                        <Label text="%editProfile.contact.title"
+                               styleClass="section-title"/>
+
+                        <GridPane hgap="18" vgap="15">
+
+                            <columnConstraints>
+                                <ColumnConstraints percentWidth="50"/>
+                                <ColumnConstraints percentWidth="50"/>
+                            </columnConstraints>
+
+                            <Label text="%editProfile.email.label"
+                                   styleClass="field-heading"
+                                   GridPane.rowIndex="0"
+                                   GridPane.columnIndex="0"/>
+
+                            <TextField fx:id="emailField"
+                                       promptText="%editProfile.email.prompt"
+                                       styleClass="form-field"
+                                       GridPane.rowIndex="1"
+                                       GridPane.columnIndex="0"/>
+
+                            <Label text="%editProfile.phone.label"
+                                   styleClass="field-heading"
+                                   GridPane.rowIndex="0"
+                                   GridPane.columnIndex="1"/>
+
+                            <TextField fx:id="phoneField"
+                                       promptText="09XXXXXXXXX"
+                                       styleClass="form-field"
+                                       GridPane.rowIndex="1"
+                                       GridPane.columnIndex="1"/>
+
+                            <Label text="%editProfile.address.label"
+                                   styleClass="field-heading"
+                                   GridPane.rowIndex="2"
+                                   GridPane.columnIndex="0"
+                                   GridPane.columnSpan="2"/>
+
+                            <TextField fx:id="addressField"
+                                       promptText="%editProfile.address.prompt"
+                                       styleClass="form-field"
+                                       GridPane.rowIndex="3"
+                                       GridPane.columnIndex="0"
+                                       GridPane.columnSpan="2"/>
+
+                        </GridPane>
+                    </VBox>
+
+                    <!-- ACTIONS -->
+                    <VBox spacing="12">
+                        <Label fx:id="statusLabel"
+                               wrapText="true"
+                               styleClass="form-status"/>
+
+                        <HBox spacing="12" alignment="CENTER_RIGHT">
+                            <Button text="%editProfile.cancel"
+                                    onAction="#handleCancel"
+                                    styleClass="secondary-button"/>
+
+                            <Button text="%editProfile.save"
+                                    onAction="#handleSave"
+                                    styleClass="primary-button"/>
+                        </HBox>
+                    </VBox>
+
+                </VBox>
+            </content>
+        </ScrollPane>
+    </center>
+
+</BorderPane>

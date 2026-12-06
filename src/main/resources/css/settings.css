@@ -1,0 +1,339 @@
+/* =========================================
+   SETTINGS ROOT
+========================================= */
+
+.settings-root {
+    -fx-background-color: #090a0c;
+    -fx-font-family: "Arial";
+}
+
+.settings-scroll {
+    -fx-background-color: transparent;
+    -fx-background: #090a0c;
+    -fx-border-color: transparent;
+}
+
+.settings-scroll > .viewport {
+    -fx-background-color: #090a0c;
+}
+
+.settings-scroll .scroll-bar:vertical {
+    -fx-background-color: transparent;
+    -fx-pref-width: 9px;
+}
+
+.settings-scroll .scroll-bar:vertical .thumb {
+    -fx-background-color: #393939;
+    -fx-background-radius: 10px;
+}
+
+/* =========================================
+   TOPBAR
+========================================= */
+
+.settings-topbar {
+    -fx-background-color: #101114;
+    -fx-border-color: transparent transparent #25262a transparent;
+    -fx-border-width: 0 0 1 0;
+}
+
+.settings-back-button {
+    -fx-background-color: #1c1d21;
+    -fx-text-fill: #e6e6e6;
+    -fx-font-size: 13px;
+    -fx-font-weight: bold;
+    -fx-background-radius: 9px;
+    -fx-padding: 11px 17px;
+    -fx-cursor: hand;
+}
+
+.settings-back-button:hover {
+    -fx-background-color: #292a2f;
+}
+
+.settings-eyebrow {
+    -fx-text-fill: #e3212b;
+    -fx-font-size: 10px;
+    -fx-font-weight: bold;
+}
+
+.settings-page-title {
+    -fx-text-fill: #ffffff;
+    -fx-font-size: 25px;
+    -fx-font-weight: bold;
+}
+
+.settings-brand {
+    -fx-text-fill: #e3212b;
+    -fx-font-size: 12px;
+    -fx-font-weight: bold;
+}
+
+/* =========================================
+   CONTENT
+========================================= */
+
+.settings-content {
+    -fx-background-color: transparent;
+}
+
+.settings-heading {
+    -fx-text-fill: #ffffff;
+    -fx-font-size: 25px;
+    -fx-font-weight: bold;
+}
+
+.settings-description {
+    -fx-text-fill: #92949b;
+    -fx-font-size: 12px;
+}
+
+/* =========================================
+   SETTINGS CARDS
+========================================= */
+
+.settings-card {
+    -fx-background-color: linear-gradient(
+            to bottom right,
+            #17181c,
+            #111215
+    );
+    -fx-background-radius: 14px;
+    -fx-border-color: #292a30;
+    -fx-border-radius: 14px;
+    -fx-border-width: 1px;
+    -fx-padding: 23px;
+}
+
+.settings-section-eyebrow {
+    -fx-text-fill: #e3212b;
+    -fx-font-size: 10px;
+    -fx-font-weight: bold;
+}
+
+.settings-section-title {
+    -fx-text-fill: #ffffff;
+    -fx-font-size: 17px;
+    -fx-font-weight: bold;
+}
+
+.settings-separator {
+    -fx-background-color: #292a30;
+}
+
+/* =========================================
+   FIELD LABELS
+========================================= */
+
+.settings-field-label {
+    -fx-text-fill: #e8e8e8;
+    -fx-font-size: 13px;
+    -fx-font-weight: bold;
+}
+
+.settings-option-description {
+    -fx-text-fill: #92949b;
+    -fx-font-size: 11px;
+}
+
+/* =========================================
+   COMBO BOX
+========================================= */
+
+.settings-combo {
+    -fx-background-color: #202126;
+    -fx-background-radius: 8px;
+    -fx-border-color: #36373d;
+    -fx-border-radius: 8px;
+    -fx-border-width: 1px;
+    -fx-pref-height: 43px;
+    -fx-font-size: 13px;
+}
+
+.settings-combo > .list-cell {
+    -fx-background-color: transparent;
+    -fx-text-fill: #ffffff;
+    -fx-padding: 0 12px;
+}
+
+.settings-combo .arrow {
+    -fx-background-color: #bfc0c5;
+}
+
+.settings-combo .list-view {
+    -fx-background-color: #1b1c20;
+    -fx-border-color: #36373d;
+}
+
+.settings-combo .list-view .list-cell {
+    -fx-background-color: #1b1c20;
+    -fx-text-fill: #ffffff;
+    -fx-padding: 10px;
+}
+
+.settings-combo .list-view .list-cell:hover {
+    -fx-background-color: #34353b;
+}
+
+.settings-combo .list-view .list-cell:selected {
+    -fx-background-color: #a91b23;
+}
+
+/* =========================================
+   CHECKBOXES
+========================================= */
+
+.settings-checkbox {
+    -fx-text-fill: #ededed;
+    -fx-font-size: 13px;
+    -fx-font-weight: bold;
+}
+
+.settings-checkbox .box {
+    -fx-background-color: #202126;
+    -fx-border-color: #55565d;
+    -fx-border-radius: 4px;
+    -fx-background-radius: 4px;
+    -fx-pref-width: 17px;
+    -fx-pref-height: 17px;
+}
+
+.settings-checkbox:selected .box {
+    -fx-background-color: #e3212b;
+    -fx-border-color: #e3212b;
+}
+
+.settings-checkbox:selected .mark {
+    -fx-background-color: white;
+}
+
+/* =========================================
+   BUTTONS
+========================================= */
+
+.settings-secondary-button {
+    -fx-background-color: #222328;
+    -fx-text-fill: #ededed;
+    -fx-border-color: #3b3c43;
+    -fx-border-radius: 8px;
+    -fx-background-radius: 8px;
+    -fx-padding: 11px 17px;
+    -fx-font-size: 12px;
+    -fx-font-weight: bold;
+    -fx-cursor: hand;
+}
+
+.settings-secondary-button:hover {
+    -fx-background-color: #303137;
+    -fx-border-color: #e3212b;
+}
+
+.settings-save-button {
+    -fx-background-color: linear-gradient(
+            to right,
+            #e3212b,
+            #b91620
+    );
+    -fx-text-fill: white;
+    -fx-background-radius: 8px;
+    -fx-padding: 13px 23px;
+    -fx-font-size: 12px;
+    -fx-font-weight: bold;
+    -fx-cursor: hand;
+}
+
+.settings-save-button:hover {
+    -fx-background-color: #f02a34;
+}
+
+/* =========================================
+   ABOUT
+========================================= */
+
+.settings-about-value {
+    -fx-text-fill: #bfc0c5;
+    -fx-font-size: 12px;
+}
+
+/* =========================================
+   STATUS
+========================================= */
+
+.settings-status {
+    -fx-font-size: 11px;
+}
+
+.settings-status-success {
+    -fx-text-fill: #55c78a;
+}
+
+.settings-status-error {
+    -fx-text-fill: #f05b64;
+}
+
+/* =========================================
+   LIGHT THEME
+========================================= */
+
+.settings-root.light-theme {
+    -fx-background-color: #f3f4f6;
+}
+
+.settings-root.light-theme .settings-scroll {
+    -fx-background: #f3f4f6;
+}
+
+.settings-root.light-theme .settings-scroll > .viewport {
+    -fx-background-color: #f3f4f6;
+}
+
+.settings-root.light-theme .settings-topbar {
+    -fx-background-color: #ffffff;
+    -fx-border-color: transparent transparent #e1e2e6 transparent;
+}
+
+.settings-root.light-theme .settings-page-title,
+.settings-root.light-theme .settings-heading,
+.settings-root.light-theme .settings-section-title {
+    -fx-text-fill: #17181c;
+}
+
+.settings-root.light-theme .settings-description,
+.settings-root.light-theme .settings-option-description {
+    -fx-text-fill: #737780;
+}
+
+.settings-root.light-theme .settings-card {
+    -fx-background-color: #ffffff;
+    -fx-border-color: #e1e2e6;
+}
+
+.settings-root.light-theme .settings-field-label,
+.settings-root.light-theme .settings-checkbox {
+    -fx-text-fill: #292a30;
+}
+
+.settings-root.light-theme .settings-about-value {
+    -fx-text-fill: #555861;
+}
+
+.settings-root.light-theme .settings-back-button,
+.settings-root.light-theme .settings-secondary-button {
+    -fx-background-color: #f0f0f2;
+    -fx-text-fill: #24252a;
+    -fx-border-color: #dedfe3;
+}
+
+.settings-root.light-theme .settings-combo {
+    -fx-background-color: #ffffff;
+    -fx-border-color: #d7d8dd;
+}
+
+.settings-root.light-theme .settings-combo > .list-cell {
+    -fx-text-fill: #24252a;
+}
+
+.settings-root.light-theme .settings-checkbox .box {
+    -fx-background-color: #ffffff;
+    -fx-border-color: #b8bac1;
+}

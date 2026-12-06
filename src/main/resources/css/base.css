@@ -1,0 +1,119 @@
+/* =========================================
+   KICKSTARTGYM - GLOBAL STYLES
+   ========================================= */
+
+.login-root {
+    -fx-font-family: "Arial";
+    -fx-background-color: #080808;
+}
+
+.main-layout {
+    -fx-background-color: transparent;
+}
+
+/* BRANDING PANEL */
+
+.hero-panel {
+    -fx-background-color:
+            radial-gradient(center 85% 85%, radius 75%,
+            #3b1014 0%, #151012 42%, #090909 100%);
+    -fx-min-width: 400px;
+    -fx-padding: 55px 65px;
+}
+
+.hero-content {
+    -fx-max-width: 520px;
+    -fx-max-height: 590px;
+}
+
+.brand-icon {
+    -fx-background-color: #e3212b;
+    -fx-background-radius: 13px;
+    -fx-min-width: 45px;
+    -fx-min-height: 45px;
+    -fx-max-width: 45px;
+    -fx-max-height: 45px;
+}
+
+.brand-icon-letter {
+    -fx-text-fill: white;
+    -fx-font-size: 29px;
+    -fx-font-weight: 900;
+}
+
+.brand-name {
+    -fx-text-fill: white;
+    -fx-font-size: 17px;
+    -fx-font-weight: 900;
+}
+
+.brand-subtitle {
+    -fx-text-fill: #e3212b;
+    -fx-font-size: 10px;
+    -fx-font-weight: bold;
+}
+
+.hero-eyebrow {
+    -fx-text-fill: #e3212b;
+    -fx-font-size: 12px;
+    -fx-font-weight: bold;
+}
+
+.hero-title {
+    -fx-text-fill: white;
+    -fx-font-size: 58px;
+    -fx-font-weight: 900;
+}
+
+.hero-title-accent {
+    -fx-text-fill: #e3212b;
+}
+
+.hero-description {
+    -fx-text-fill: #b7b7b7;
+    -fx-font-size: 15px;
+    -fx-line-spacing: 5px;
+}
+
+.accent-line {
+    -fx-background-color: #e3212b;
+    -fx-pref-width: 28px;
+    -fx-pref-height: 3px;
+    -fx-max-width: 28px;
+    -fx-max-height: 3px;
+}
+
+.hero-footer {
+    -fx-text-fill: #888888;
+    -fx-font-size: 9px;
+    -fx-font-weight: bold;
+}
+
+.background-letter {
+    -fx-text-fill: rgba(255,255,255,0.025);
+    -fx-font-size: 330px;
+    -fx-font-weight: 900;
+    -fx-translate-x: 25px;
+    -fx-translate-y: 65px;
+}
+
+/* FORM PANEL */
+
+.form-panel {
+    -fx-background-color: #111111;
+    -fx-min-width: 390px;
+    -fx-pref-width: 470px;
+    -fx-padding: 45px;
+}
+
+/* LIGHT THEME */
+
+.login-root.light-theme .form-panel {
+    -fx-background-color: #f5f5f5;
+}
+
+.login-root.light-theme .hero-panel {
+    -fx-background-color:
+            radial-gradient(center 85% 85%, radius 75%,
+            #681c23 0%, #2a1518 48%, #111111 100%);
+}

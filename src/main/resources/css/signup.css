@@ -1,0 +1,268 @@
+/* =========================================
+   KICKSTARTGYM - SIGNUP SCREEN
+   ========================================= */
+
+.signup-card {
+    -fx-max-width: 370px;
+}
+
+/* SCROLLABLE FORM */
+
+.signup-scroll {
+    -fx-background-color: transparent;
+    -fx-background: transparent;
+    -fx-border-color: transparent;
+    -fx-padding: 0;
+}
+
+.signup-scroll > .viewport {
+    -fx-background-color: transparent;
+}
+
+.signup-scroll > .scroll-bar:vertical {
+    -fx-background-color: transparent;
+    -fx-pref-width: 7px;
+}
+
+.signup-scroll > .scroll-bar:vertical .thumb {
+    -fx-background-color: #454545;
+    -fx-background-radius: 10px;
+}
+
+.signup-scroll > .scroll-bar:vertical .track {
+    -fx-background-color: transparent;
+}
+
+/* DATE PICKER */
+
+.date-picker.input-field {
+    -fx-background-color: #1c1c1c;
+    -fx-border-color: #303030;
+    -fx-border-radius: 9px;
+    -fx-background-radius: 9px;
+    -fx-pref-height: 49px;
+}
+
+.date-picker.input-field .text-field {
+    -fx-background-color: transparent;
+    -fx-text-fill: white;
+    -fx-prompt-text-fill: #707070;
+}
+
+.date-picker.input-field .arrow-button {
+    -fx-background-color: transparent;
+}
+
+.date-picker.input-field .arrow {
+    -fx-background-color: #e3212b;
+}
+
+/* GENDER COMBOBOX */
+
+.combo-box.input-field {
+    -fx-background-color: #1c1c1c;
+    -fx-border-color: #303030;
+    -fx-border-radius: 9px;
+    -fx-background-radius: 9px;
+    -fx-pref-height: 49px;
+}
+
+.combo-box.input-field .list-cell {
+    -fx-text-fill: white;
+    -fx-background-color: transparent;
+}
+
+.combo-box.input-field .arrow {
+    -fx-background-color: #e3212b;
+}
+
+.combo-box-popup .list-view {
+    -fx-background-color: #1c1c1c;
+    -fx-border-color: #303030;
+}
+
+.combo-box-popup .list-cell {
+    -fx-background-color: #1c1c1c;
+    -fx-text-fill: white;
+}
+
+.combo-box-popup .list-cell:hover {
+    -fx-background-color: #e3212b;
+}
+
+/* LIGHT THEME */
+
+.login-root.light-theme .date-picker.input-field,
+.login-root.light-theme .combo-box.input-field {
+    -fx-background-color: white;
+    -fx-border-color: #dddddd;
+}
+
+.login-root.light-theme .date-picker.input-field .text-field {
+    -fx-text-fill: #171717;
+}
+
+.login-root.light-theme .combo-box.input-field .list-cell {
+    -fx-text-fill: #171717;
+}
+
+.login-root.light-theme .combo-box-popup .list-view,
+.login-root.light-theme .combo-box-popup .list-cell {
+    -fx-background-color: white;
+    -fx-text-fill: #171717;
+}
+
+.login-root.light-theme .combo-box-popup .list-cell:hover {
+    -fx-background-color: #e3212b;
+    -fx-text-fill: white;
+}
+
+/* =========================================
+   CUSTOM BIRTHDAY PICKER
+========================================= */
+
+.birthday-picker {
+    -fx-pref-height: 46px;
+    -fx-background-color: #171717;
+    -fx-background-radius: 10px;
+    -fx-border-color: #333333;
+    -fx-border-radius: 10px;
+    -fx-border-width: 1px;
+}
+
+.birthday-picker:hover {
+    -fx-border-color: #e3212b;
+}
+
+.birthday-picker:focused {
+    -fx-border-color: #e3212b;
+    -fx-border-width: 1.5px;
+}
+
+.birthday-picker > .text-field {
+    -fx-background-color: transparent;
+    -fx-text-fill: white;
+    -fx-prompt-text-fill: #777777;
+    -fx-background-radius: 10px;
+    -fx-border-width: 0;
+    -fx-padding: 0 12px;
+}
+
+.birthday-picker > .arrow-button {
+    -fx-background-color: transparent;
+    -fx-background-radius: 0 10px 10px 0;
+}
+
+.birthday-picker > .arrow-button:hover {
+    -fx-background-color: #292929;
+}
+
+.birthday-picker > .arrow-button > .arrow {
+    -fx-background-color: #e3212b;
+}
+
+/* =========================================
+   CALENDAR POPUP
+========================================= */
+
+.date-picker-popup {
+    -fx-background-color: #151515;
+    -fx-border-color: #383838;
+    -fx-border-radius: 12px;
+    -fx-background-radius: 12px;
+}
+
+.date-picker-popup > .month-year-pane {
+    -fx-background-color: #202020;
+    -fx-background-radius: 12px 12px 0 0;
+}
+
+.date-picker-popup > .month-year-pane .label {
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+}
+
+.date-picker-popup > .month-year-pane .spinner .button {
+    -fx-background-color: transparent;
+}
+
+.date-picker-popup > .month-year-pane .spinner .button:hover {
+    -fx-background-color: #353535;
+}
+
+.date-picker-popup > .month-year-pane .spinner .button .left-arrow,
+.date-picker-popup > .month-year-pane .spinner .button .right-arrow {
+    -fx-background-color: #e3212b;
+}
+
+/* =========================================
+   WEEKDAY LABELS
+========================================= */
+
+.date-picker-popup .day-name-cell {
+    -fx-text-fill: #e3212b;
+    -fx-font-weight: bold;
+}
+
+/* =========================================
+   CALENDAR DAYS
+========================================= */
+
+.date-picker-popup .day-cell {
+    -fx-background-color: #151515;
+    -fx-text-fill: #eeeeee;
+    -fx-background-radius: 6px;
+}
+
+.date-picker-popup .day-cell:hover {
+    -fx-background-color: #383838;
+}
+
+/* =========================================
+   DATES OUTSIDE THE CURRENT MONTH
+========================================= */
+
+.date-picker-popup .day-cell.previous-month,
+.date-picker-popup .day-cell.next-month {
+    -fx-text-fill: #666666;
+    -fx-opacity: 0.45;
+}
+
+/* Hover on dates outside the current month */
+.date-picker-popup .day-cell.previous-month:hover,
+.date-picker-popup .day-cell.next-month:hover {
+    -fx-background-color: #252525;
+    -fx-text-fill: #888888;
+    -fx-opacity: 0.65;
+}
+
+
+/* =========================================
+   SELECTED DATE
+========================================= */
+
+.date-picker-popup .day-cell:selected,
+.date-picker-popup .selected {
+    -fx-background-color: #e3212b;
+    -fx-text-fill: white;
+    -fx-background-radius: 6px;
+    -fx-opacity: 1;
+}
+
+/* =========================================
+   TODAY
+========================================= */
+
+.date-picker-popup .today {
+    -fx-border-color: #e3212b;
+    -fx-border-radius: 6px;
+}
+
+/* =========================================
+   DISABLED DATES
+========================================= */
+
+.date-picker-popup .day-cell:disabled {
+    -fx-text-fill: #555555;
+    -fx-opacity: 0.5;
+}

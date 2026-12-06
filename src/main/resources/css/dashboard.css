@@ -1,0 +1,342 @@
+/* =========================================
+   KICKSTARTGYM - PREMIUM MEMBER DASHBOARD
+   Theme: Charcoal / Black / Red
+========================================= */
+
+/* ROOT */
+
+.dashboard-root {
+    -fx-background-color: #090a0c;
+    -fx-font-family: "Arial";
+}
+
+/* =========================================
+   SIDEBAR
+========================================= */
+
+.dashboard-sidebar {
+    -fx-background-color: #101114;
+    -fx-pref-width: 245px;
+    -fx-min-width: 215px;
+    -fx-border-color: transparent #25262b transparent transparent;
+    -fx-border-width: 0 1px 0 0;
+}
+
+.dashboard-brand-icon {
+    -fx-background-color: linear-gradient(to bottom right, #f12b36, #a90e19);
+    -fx-background-radius: 11px;
+    -fx-min-width: 42px;
+    -fx-min-height: 42px;
+    -fx-max-width: 42px;
+    -fx-max-height: 42px;
+    -fx-text-fill: white;
+    -fx-font-size: 26px;
+    -fx-font-weight: 900;
+    -fx-alignment: center;
+    -fx-effect: dropshadow(gaussian, rgba(227, 33, 43, 0.22), 12, 0.2, 0, 3);
+}
+
+.dashboard-brand-name {
+    -fx-text-fill: #f5f5f5;
+    -fx-font-size: 13px;
+    -fx-font-weight: 900;
+}
+
+.dashboard-brand-subtitle {
+    -fx-text-fill: #ef3b45;
+    -fx-font-size: 9px;
+    -fx-font-weight: bold;
+    -fx-letter-spacing: 1px;
+}
+
+.sidebar-section-label {
+    -fx-text-fill: #777982;
+    -fx-font-size: 10px;
+    -fx-font-weight: bold;
+    -fx-padding: 0 0 9px 9px;
+}
+
+.sidebar-button {
+    -fx-background-color: transparent;
+    -fx-text-fill: #a5a6ad;
+    -fx-font-size: 12px;
+    -fx-alignment: center-left;
+    -fx-padding: 13px 14px;
+    -fx-background-radius: 9px;
+    -fx-cursor: hand;
+}
+
+.sidebar-button:hover {
+    -fx-background-color: #202126;
+    -fx-text-fill: #ffffff;
+}
+
+.sidebar-button-active {
+    -fx-background-color: linear-gradient(to right, #351619, #251416);
+    -fx-text-fill: #ff525b;
+    -fx-font-weight: bold;
+    -fx-border-color: transparent transparent transparent #e3212b;
+    -fx-border-width: 0 0 0 3px;
+}
+
+.sidebar-footer {
+    -fx-text-fill: #666871;
+    -fx-font-size: 9px;
+}
+
+/* =========================================
+   MAIN CONTENT
+========================================= */
+
+.dashboard-content {
+    -fx-background-color: #090a0c;
+}
+
+.dashboard-topbar {
+    -fx-padding: 23px 35px;
+    -fx-background-color: #101114;
+    -fx-border-color: transparent transparent #25262b transparent;
+    -fx-border-width: 0 0 1px 0;
+}
+
+.dashboard-eyebrow,
+.banner-eyebrow {
+    -fx-text-fill: #ed3944;
+    -fx-font-size: 10px;
+    -fx-font-weight: bold;
+}
+
+.dashboard-page-title {
+    -fx-text-fill: #f7f7f8;
+    -fx-font-size: 23px;
+    -fx-font-weight: bold;
+}
+
+/* =========================================
+   ACCOUNT BUTTON
+========================================= */
+
+.account-button {
+    -fx-background-color: #1b1c21;
+    -fx-text-fill: #f5f5f5;
+    -fx-font-size: 11px;
+    -fx-padding: 12px 17px;
+    -fx-background-radius: 9px;
+    -fx-border-color: #34353c;
+    -fx-border-radius: 9px;
+    -fx-cursor: hand;
+}
+
+.account-button:hover {
+    -fx-background-color: #25262c;
+    -fx-border-color: #d92b35;
+}
+
+.account-button:pressed {
+    -fx-background-color: #301518;
+}
+
+/* =========================================
+   DASHBOARD BODY
+========================================= */
+
+.dashboard-main {
+    -fx-padding: 35px;
+}
+
+.welcome-title {
+    -fx-text-fill: #f7f7f8;
+    -fx-font-size: 28px;
+    -fx-font-weight: bold;
+}
+
+.dashboard-description,
+.banner-description {
+    -fx-text-fill: #92949d;
+    -fx-font-size: 12px;
+}
+
+/* =========================================
+   FEATURE BANNER
+========================================= */
+
+.dashboard-banner {
+    -fx-background-color:
+            linear-gradient(to right, #351519, #211416, #151619);
+    -fx-background-radius: 15px;
+    -fx-padding: 27px;
+    -fx-border-color: #54272c;
+    -fx-border-radius: 15px;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.22), 16, 0.12, 0, 5);
+}
+
+.banner-title {
+    -fx-text-fill: #ffffff;
+    -fx-font-size: 25px;
+    -fx-font-weight: 900;
+}
+
+.banner-description {
+    -fx-text-fill: #c0aeb0;
+}
+
+/* =========================================
+   SECTION HEADINGS
+========================================= */
+
+.dashboard-section-title {
+    -fx-text-fill: #f1f1f2;
+    -fx-font-size: 13px;
+    -fx-font-weight: bold;
+}
+
+/* =========================================
+   DASHBOARD CARDS
+========================================= */
+
+.overview-card,
+.dashboard-detail-card {
+    -fx-background-color: linear-gradient(to bottom right, #191a1f, #141519);
+    -fx-background-radius: 13px;
+    -fx-border-color: #2c2d34;
+    -fx-border-radius: 13px;
+    -fx-padding: 21px;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.16), 10, 0.1, 0, 3);
+}
+
+.overview-card:hover,
+.dashboard-detail-card:hover {
+    -fx-border-color: #514047;
+}
+
+.card-eyebrow {
+    -fx-text-fill: #9698a1;
+    -fx-font-size: 9px;
+    -fx-font-weight: bold;
+}
+
+.card-value,
+.detail-value {
+    -fx-text-fill: #f5f5f6;
+    -fx-font-size: 22px;
+    -fx-font-weight: bold;
+}
+
+.card-description {
+    -fx-text-fill: #898b94;
+    -fx-font-size: 11px;
+}
+
+/* =========================================
+   STATUS
+========================================= */
+
+.dashboard-status {
+    -fx-text-fill: #f0444e;
+    -fx-font-size: 11px;
+    -fx-font-weight: bold;
+}
+
+/* =========================================
+   LIGHT THEME
+========================================= */
+
+.dashboard-root.light-theme {
+    -fx-background-color: #f3f4f6;
+}
+
+.dashboard-root.light-theme .dashboard-sidebar,
+.dashboard-root.light-theme .dashboard-topbar {
+    -fx-background-color: #ffffff;
+    -fx-border-color: transparent #e4e5e9 transparent transparent;
+}
+
+.dashboard-root.light-theme .dashboard-content {
+    -fx-background-color: #f3f4f6;
+}
+
+.dashboard-root.light-theme .dashboard-page-title,
+.dashboard-root.light-theme .welcome-title,
+.dashboard-root.light-theme .dashboard-section-title,
+.dashboard-root.light-theme .card-value,
+.dashboard-root.light-theme .detail-value {
+    -fx-text-fill: #191a1e;
+}
+
+.dashboard-root.light-theme .dashboard-description,
+.dashboard-root.light-theme .card-description {
+    -fx-text-fill: #70727b;
+}
+
+.dashboard-root.light-theme .dashboard-eyebrow,
+.dashboard-root.light-theme .dashboard-status {
+    -fx-text-fill: #d82430;
+}
+
+.dashboard-root.light-theme .overview-card,
+.dashboard-root.light-theme .dashboard-detail-card {
+    -fx-background-color: #ffffff;
+    -fx-border-color: #e2e3e8;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.05), 9, 0.1, 0, 2);
+}
+
+.dashboard-root.light-theme .card-eyebrow {
+    -fx-text-fill: #777982;
+}
+
+.dashboard-root.light-theme .account-button {
+    -fx-background-color: #f5f5f6;
+    -fx-text-fill: #222329;
+    -fx-border-color: #dedfe4;
+}
+
+.dashboard-root.light-theme .account-button:hover {
+    -fx-background-color: #eeeeef;
+    -fx-border-color: #d82430;
+}
+
+.dashboard-root.light-theme .sidebar-button {
+    -fx-text-fill: #62646d;
+}
+
+.dashboard-root.light-theme .sidebar-button:hover {
+    -fx-background-color: #f0f0f2;
+    -fx-text-fill: #191a1e;
+}
+
+.dashboard-root.light-theme .sidebar-button-active {
+    -fx-background-color: #fce9ea;
+    -fx-text-fill: #d82430;
+    -fx-border-color: transparent transparent transparent #d82430;
+}
+
+.dashboard-root.light-theme .sidebar-section-label,
+.dashboard-root.light-theme .sidebar-footer {
+    -fx-text-fill: #858791;
+}
+
+.dashboard-root.light-theme .dashboard-banner {
+    -fx-background-color:
+            linear-gradient(to right, #f8e1e3, #f4edef, #eeeeef);
+    -fx-border-color: #edc7ca;
+}
+
+.dashboard-root.light-theme .banner-title {
+    -fx-text-fill: #191a1e;
+}
+
+.dashboard-root.light-theme .banner-description {
+    -fx-text-fill: #666872;
+}
+
+.dashboard-root.light-theme .banner-eyebrow {
+    -fx-text-fill: #d82430;
+}
+
+.dashboard-root.light-theme .dashboard-brand-name {
+    -fx-text-fill: #191a1e;
+}
+
+.dashboard-root.light-theme .dashboard-brand-subtitle {
+    -fx-text-fill: #d82430;
+}

@@ -1,0 +1,358 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import java.net.URL?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.CheckBox?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.DatePicker?>
+<?import javafx.scene.control.Hyperlink?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.PasswordField?>
+<?import javafx.scene.control.ScrollPane?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.Region?>
+<?import javafx.scene.layout.StackPane?>
+<?import javafx.scene.layout.VBox?>
+
+<StackPane fx:id="root"
+           xmlns="http://javafx.com/javafx/27"
+           xmlns:fx="http://javafx.com/fxml/1"
+           fx:controller="kickstartgym.controllers.SignupController"
+           styleClass="login-root">
+
+    <stylesheets>
+        <URL value="@../css/base.css"/>
+        <URL value="@../css/components.css"/>
+        <URL value="@../css/signup.css"/>
+    </stylesheets>
+
+    <HBox styleClass="main-layout">
+
+        <!-- LEFT: BRANDING PANEL -->
+        <StackPane styleClass="hero-panel" HBox.hgrow="ALWAYS">
+
+            <VBox styleClass="hero-content" spacing="0">
+
+                <HBox alignment="CENTER_LEFT" spacing="12">
+                    <StackPane styleClass="brand-icon">
+                        <Label text="C" styleClass="brand-icon-letter"/>
+                    </StackPane>
+
+                    <VBox spacing="2">
+                        <Label text="KICKSTART" styleClass="brand-name"/>
+                        <Label text="GYM" styleClass="brand-subtitle"/>
+                    </VBox>
+                </HBox>
+
+                <Region VBox.vgrow="ALWAYS"/>
+
+                <Label text="START YOUR" styleClass="hero-eyebrow"/>
+                <Label text="NEXT" styleClass="hero-title"/>
+                <Label text="CHAPTER." styleClass="hero-title hero-title-accent"/>
+
+                <Region prefHeight="18"/>
+
+                <Label text="Create your account and take the first step toward your fitness goals."
+                       styleClass="hero-description"
+                       wrapText="true"
+                       maxWidth="390"/>
+
+                <Region VBox.vgrow="ALWAYS"/>
+
+                <HBox alignment="CENTER_LEFT" spacing="10">
+                    <Region styleClass="accent-line"/>
+                    <Label text="YOUR JOURNEY. YOUR PACE. YOUR PROGRESS."
+                           styleClass="hero-footer"/>
+                </HBox>
+
+            </VBox>
+
+            <Label text="C"
+                   styleClass="background-letter"
+                   StackPane.alignment="BOTTOM_RIGHT"/>
+
+        </StackPane>
+
+        <!-- RIGHT: FORM PANEL -->
+        <StackPane styleClass="form-panel">
+
+            <!-- REGISTRATION FORM -->
+            <ScrollPane fx:id="signupScroll"
+                        fitToWidth="true"
+                        hbarPolicy="NEVER"
+                        vbarPolicy="AS_NEEDED"
+                        styleClass="signup-scroll">
+
+                <VBox styleClass="signup-card" spacing="0">
+
+                    <VBox spacing="6">
+                        <Label text="JOIN KICKSTARTGYM"
+                               styleClass="form-eyebrow"/>
+
+                        <Label text="Create account."
+                               styleClass="form-title"/>
+
+                        <Label text="Enter your personal information to get started."
+                               styleClass="form-description"
+                               wrapText="true"/>
+                    </VBox>
+
+                    <Region prefHeight="22"/>
+
+                    <!-- PERSONAL INFORMATION -->
+                    <Label text="PERSONAL INFORMATION"
+                           styleClass="section-label"/>
+
+                    <Region prefHeight="12"/>
+
+                    <VBox spacing="7">
+                        <Label text="First name *"
+                               styleClass="field-label"/>
+
+                        <TextField fx:id="firstNameField"
+                                   promptText="Enter your first name"
+                                   styleClass="input-field"/>
+                    </VBox>
+
+                    <Region prefHeight="12"/>
+
+                    <VBox spacing="7">
+                        <Label text="Middle name / initial"
+                               styleClass="field-label"/>
+
+                        <TextField fx:id="middleInitialField"
+                                   promptText="Enter your middle name or initial (e.g. D.)"
+                                   styleClass="input-field"/>
+                    </VBox>
+
+                    <Region prefHeight="12"/>
+
+                    <VBox spacing="7">
+                        <Label text="Last name *"
+                               styleClass="field-label"/>
+
+                        <TextField fx:id="lastNameField"
+                                   promptText="Enter your last name"
+                                   styleClass="input-field"/>
+                    </VBox>
+
+                    <Region prefHeight="12"/>
+
+                    <VBox spacing="7">
+                        <Label text="Username *"
+                               styleClass="field-label"/>
+
+                        <TextField fx:id="usernameField"
+                                   promptText="Choose a username"
+                                   styleClass="input-field"/>
+                    </VBox>
+
+                    <Region prefHeight="12"/>
+
+                    <!-- CUSTOM BIRTHDAY PICKER -->
+                    <VBox spacing="7">
+                        <Label text="Birthday *"
+                               styleClass="field-label"/>
+
+                        <DatePicker fx:id="birthdayPicker"
+                                    promptText="Select your birthday"
+                                    maxWidth="Infinity"
+                                    styleClass="birthday-picker"/>
+                    </VBox>
+
+                    <Region prefHeight="12"/>
+
+                    <VBox spacing="7">
+                        <Label text="Gender *"
+                               styleClass="field-label"/>
+
+                        <ComboBox fx:id="genderComboBox"
+                                  promptText="Select your gender"
+                                  maxWidth="Infinity"
+                                  styleClass="input-field"/>
+                    </VBox>
+
+                    <Region prefHeight="22"/>
+
+                    <!-- CONTACT INFORMATION -->
+                    <Label text="CONTACT INFORMATION"
+                           styleClass="section-label"/>
+
+                    <Region prefHeight="12"/>
+
+                    <VBox spacing="7">
+                        <Label text="Email address *"
+                               styleClass="field-label"/>
+
+                        <TextField fx:id="emailField"
+                                   promptText="Enter your email address"
+                                   styleClass="input-field"/>
+                    </VBox>
+
+                    <Region prefHeight="12"/>
+
+                    <VBox spacing="7">
+                        <Label text="Phone number *"
+                               styleClass="field-label"/>
+
+                        <TextField fx:id="phoneField"
+                                   promptText="e.g. 09123456789"
+                                   styleClass="input-field"/>
+                    </VBox>
+
+                    <Region prefHeight="12"/>
+
+                    <VBox spacing="7">
+                        <Label text="Complete address *"
+                               styleClass="field-label"/>
+
+                        <TextField fx:id="addressField"
+                                   promptText="House no., street, barangay, city"
+                                   styleClass="input-field"/>
+                    </VBox>
+
+                    <Region prefHeight="22"/>
+
+                    <!-- ACCOUNT SECURITY -->
+                    <Label text="ACCOUNT SECURITY"
+                           styleClass="section-label"/>
+
+                    <Region prefHeight="12"/>
+
+                    <VBox spacing="7">
+                        <Label text="Password *"
+                               styleClass="field-label"/>
+
+                        <StackPane>
+                            <PasswordField fx:id="passwordField"
+                                           promptText="Create a password"
+                                           styleClass="input-field"/>
+
+                            <TextField fx:id="visiblePasswordField"
+                                       promptText="Create a password"
+                                       styleClass="input-field"
+                                       visible="false"
+                                       managed="false"/>
+                        </StackPane>
+                    </VBox>
+
+                    <Region prefHeight="12"/>
+
+                    <VBox spacing="7">
+                        <Label text="Confirm password *"
+                               styleClass="field-label"/>
+
+                        <StackPane>
+                            <PasswordField fx:id="confirmPasswordField"
+                                           promptText="Re-enter your password"
+                                           styleClass="input-field"/>
+
+                            <TextField fx:id="visibleConfirmPasswordField"
+                                       promptText="Re-enter your password"
+                                       styleClass="input-field"
+                                       visible="false"
+                                       managed="false"/>
+                        </StackPane>
+                    </VBox>
+
+                    <Region prefHeight="10"/>
+
+                    <HBox alignment="CENTER_RIGHT">
+                        <CheckBox fx:id="showPasswordCheckBox"
+                                  text="Show password"
+                                  onAction="#handleShowPassword"
+                                  styleClass="terms-checkbox"/>
+                    </HBox>
+
+                    <Region prefHeight="15"/>
+
+                    <Label fx:id="statusLabel"
+                           text=""
+                           wrapText="true"
+                           styleClass="status-label"/>
+
+                    <Button text="CONTINUE TO EMAIL VERIFICATION"
+                            onAction="#handleSignUp"
+                            maxWidth="Infinity"
+                            styleClass="primary-button"/>
+
+                    <Region prefHeight="18"/>
+
+                    <HBox alignment="CENTER" spacing="5">
+                        <Label text="Already have an account?"
+                               styleClass="signup-text"/>
+
+                        <Hyperlink text="Sign in"
+                                   onAction="#handleBackToLogin"
+                                   styleClass="signup-link"/>
+                    </HBox>
+
+                    <Region prefHeight="18"/>
+
+                    <Label text="© 2026 KICKSTARTGYM. ALL RIGHTS RESERVED."
+                           styleClass="copyright-label"/>
+
+                    <Region prefHeight="12"/>
+
+                </VBox>
+            </ScrollPane>
+
+            <!-- EMAIL VERIFICATION FORM -->
+            <VBox fx:id="verificationPane"
+                  visible="false"
+                  managed="false"
+                  alignment="CENTER"
+                  spacing="16"
+                  maxWidth="420"
+                  styleClass="signup-card">
+
+                <Label text="EMAIL VERIFICATION"
+                       styleClass="form-eyebrow"/>
+
+                <Label text="Verify your email."
+                       styleClass="form-title"/>
+
+                <Label text="We've sent a six-digit verification code to:"
+                       wrapText="true"
+                       styleClass="form-description"/>
+
+                <Label fx:id="verificationEmailLabel"
+                       styleClass="section-label"
+                       wrapText="true"/>
+
+                <VBox spacing="7">
+                    <Label text="Verification code"
+                           styleClass="field-label"/>
+
+                    <TextField fx:id="verificationCodeField"
+                               promptText="Enter your 6-digit code"
+                               maxWidth="Infinity"
+                               styleClass="input-field"/>
+                </VBox>
+
+                <Label fx:id="verificationStatusLabel"
+                       wrapText="true"
+                       styleClass="status-label"/>
+
+                <Button text="VERIFY EMAIL"
+                        onAction="#handleVerifyEmail"
+                        maxWidth="Infinity"
+                        styleClass="primary-button"/>
+
+                <Button text="RESEND CODE"
+                        onAction="#handleResendCode"
+                        maxWidth="Infinity"
+                        styleClass="secondary-button"/>
+
+                <Hyperlink text="Back to sign in"
+                           onAction="#handleBackToLogin"
+                           styleClass="signup-link"/>
+
+            </VBox>
+
+        </StackPane>
+
+    </HBox>
+
+</StackPane>

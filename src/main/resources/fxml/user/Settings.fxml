@@ -1,0 +1,259 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.CheckBox?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ScrollPane?>
+<?import javafx.scene.control.Separator?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.Region?>
+<?import javafx.scene.layout.VBox?>
+<?import java.net.URL?>
+
+<BorderPane fx:id="root"
+            xmlns="http://javafx.com/javafx/27"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="kickstartgym.controllers.SettingsController"
+            styleClass="settings-root">
+
+    <stylesheets>
+        <URL value="@../../css/base.css"/>
+        <URL value="@../../css/components.css"/>
+        <URL value="@../../css/settings.css"/>
+    </stylesheets>
+
+    <top>
+        <HBox alignment="CENTER_LEFT"
+              spacing="20"
+              styleClass="settings-topbar">
+
+            <padding>
+                <Insets top="22" right="35" bottom="22" left="35"/>
+            </padding>
+
+            <Button text="%settings.back"
+                    onAction="#handleBack"
+                    styleClass="settings-back-button"/>
+
+            <VBox spacing="4">
+                <Label text="%settings.eyebrow"
+                       styleClass="settings-eyebrow"/>
+                <Label text="%settings.title"
+                       styleClass="settings-page-title"/>
+            </VBox>
+
+            <Region HBox.hgrow="ALWAYS"/>
+
+            <Label text="KICKSTARTGYM"
+                   styleClass="settings-brand"/>
+        </HBox>
+    </top>
+
+    <center>
+        <ScrollPane fitToWidth="true"
+                    styleClass="settings-scroll"
+                    hbarPolicy="NEVER">
+
+            <content>
+                <VBox spacing="22"
+                      styleClass="settings-content">
+
+                    <padding>
+                        <Insets top="30" right="40" bottom="40" left="40"/>
+                    </padding>
+
+                    <VBox spacing="6">
+                        <Label text="%settings.manage.heading"
+                               styleClass="settings-heading"/>
+                        <Label text="%settings.manage.description"
+                               styleClass="settings-description"/>
+                    </VBox>
+
+                    <!-- APPEARANCE -->
+                    <VBox spacing="16" styleClass="settings-card">
+
+                        <VBox spacing="5">
+                            <Label text="%settings.appearance.eyebrow"
+                                   styleClass="settings-section-eyebrow"/>
+                            <Label text="%settings.appearance.title"
+                                   styleClass="settings-section-title"/>
+                            <Label text="%settings.appearance.description"
+                                   styleClass="settings-description"/>
+                        </VBox>
+
+                        <Separator styleClass="settings-separator"/>
+
+                        <VBox spacing="8">
+                            <Label text="%settings.theme.label"
+                                   styleClass="settings-field-label"/>
+
+                            <ComboBox fx:id="themeComboBox"
+                                      promptText="%settings.theme.prompt"
+                                      maxWidth="Infinity"
+                                      styleClass="settings-combo"/>
+                        </VBox>
+
+                    </VBox>
+
+                    <!-- LANGUAGE -->
+                    <VBox spacing="16" styleClass="settings-card">
+
+                        <VBox spacing="5">
+                            <Label text="%settings.language.eyebrow"
+                                   styleClass="settings-section-eyebrow"/>
+                            <Label text="%settings.language.title"
+                                   styleClass="settings-section-title"/>
+                            <Label text="%settings.language.description"
+                                   styleClass="settings-description"/>
+                        </VBox>
+
+                        <Separator styleClass="settings-separator"/>
+
+                        <VBox spacing="8">
+                            <Label text="%settings.language.label"
+                                   styleClass="settings-field-label"/>
+
+                            <ComboBox fx:id="languageComboBox"
+                                      promptText="%settings.language.prompt"
+                                      maxWidth="Infinity"
+                                      styleClass="settings-combo"/>
+                        </VBox>
+
+                    </VBox>
+
+                    <!-- NOTIFICATIONS -->
+                    <VBox spacing="16" styleClass="settings-card">
+
+                        <VBox spacing="5">
+                            <Label text="%settings.notifications.eyebrow"
+                                   styleClass="settings-section-eyebrow"/>
+                            <Label text="%settings.notifications.title"
+                                   styleClass="settings-section-title"/>
+                            <Label text="%settings.notifications.description"
+                                   styleClass="settings-description"/>
+                        </VBox>
+
+                        <Separator styleClass="settings-separator"/>
+
+                        <VBox spacing="15">
+
+                            <VBox spacing="4">
+                                <CheckBox fx:id="membershipNotifications"
+                                          text="%settings.notifications.membership"
+                                          styleClass="settings-checkbox"/>
+                                <Label text="%settings.notifications.membership.description"
+                                       styleClass="settings-option-description"/>
+                            </VBox>
+
+                            <VBox spacing="4">
+                                <CheckBox fx:id="paymentNotifications"
+                                          text="%settings.notifications.payment"
+                                          styleClass="settings-checkbox"/>
+                                <Label text="%settings.notifications.payment.description"
+                                       styleClass="settings-option-description"/>
+                            </VBox>
+
+                            <VBox spacing="4">
+                                <CheckBox fx:id="attendanceNotifications"
+                                          text="%settings.notifications.attendance"
+                                          styleClass="settings-checkbox"/>
+                                <Label text="%settings.notifications.attendance.description"
+                                       styleClass="settings-option-description"/>
+                            </VBox>
+
+                        </VBox>
+
+                    </VBox>
+
+                    <!-- SECURITY -->
+                    <VBox spacing="16" styleClass="settings-card">
+
+                        <VBox spacing="5">
+                            <Label text="%settings.security.eyebrow"
+                                   styleClass="settings-section-eyebrow"/>
+                            <Label text="%settings.security.title"
+                                   styleClass="settings-section-title"/>
+                            <Label text="%settings.security.description"
+                                   styleClass="settings-description"/>
+                        </VBox>
+
+                        <Separator styleClass="settings-separator"/>
+
+                        <HBox alignment="CENTER_LEFT" spacing="15">
+
+                            <VBox spacing="4" HBox.hgrow="ALWAYS">
+                                <Label text="%settings.password.label"
+                                       styleClass="settings-field-label"/>
+                                <Label text="%settings.password.description"
+                                       styleClass="settings-option-description"
+                                       wrapText="true"/>
+                            </VBox>
+
+                            <Button text="%settings.password.button"
+                                    onAction="#handleChangePassword"
+                                    styleClass="settings-secondary-button"/>
+                        </HBox>
+
+                    </VBox>
+
+                    <!-- ABOUT -->
+                    <VBox spacing="16" styleClass="settings-card">
+
+                        <VBox spacing="5">
+                            <Label text="%settings.about.eyebrow"
+                                   styleClass="settings-section-eyebrow"/>
+                            <Label text="%settings.about.title"
+                                   styleClass="settings-section-title"/>
+                        </VBox>
+
+                        <Separator styleClass="settings-separator"/>
+
+                        <HBox alignment="CENTER_LEFT">
+                            <Label text="%settings.about.application"
+                                   styleClass="settings-field-label"/>
+                            <Region HBox.hgrow="ALWAYS"/>
+                            <Label text="KickStartGym"
+                                   styleClass="settings-about-value"/>
+                        </HBox>
+
+                        <HBox alignment="CENTER_LEFT">
+                            <Label text="%settings.about.version"
+                                   styleClass="settings-field-label"/>
+                            <Region HBox.hgrow="ALWAYS"/>
+                            <Label text="1.0.0"
+                                   styleClass="settings-about-value"/>
+                        </HBox>
+
+                        <HBox alignment="CENTER_LEFT">
+                            <Label text="%settings.about.platform"
+                                   styleClass="settings-field-label"/>
+                            <Region HBox.hgrow="ALWAYS"/>
+                            <Label text="%settings.about.platform.value"
+                                   styleClass="settings-about-value"/>
+                        </HBox>
+
+                    </VBox>
+
+                    <!-- SAVE -->
+                    <HBox alignment="CENTER_RIGHT" spacing="12">
+
+                        <Label fx:id="statusLabel"
+                               text=""
+                               styleClass="settings-status"
+                               wrapText="true"/>
+
+                        <Button text="%settings.save"
+                                onAction="#handleSave"
+                                styleClass="settings-save-button"/>
+
+                    </HBox>
+
+                </VBox>
+            </content>
+        </ScrollPane>
+    </center>
+
+</BorderPane>
